@@ -1,0 +1,7 @@
+node_modules/
+task2-functions-project/node_modules/
+coverage/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
